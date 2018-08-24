@@ -1,1 +1,1 @@
-Here I am making edits to the wiki. How devious!
+Testing wiki settings.
